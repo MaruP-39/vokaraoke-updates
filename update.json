@@ -1,7 +1,7 @@
 {
-  "databaseVersion": 15,
+  "databaseVersion": 16,
   "databaseUrl": "https:\/\/github.com\/MaruP-39\/vokaraoke-updates\/raw\/refs\/heads\/main\/vocaloid.db",
-  "sha256": "585e955b9e61835cf216878ca8a075250a8b9877a4457af47fecfacf10e47148",
+  "sha256": "45e075dc069f0e348f5b3df45999e71c6f31c222e2edf2782bfa3b940ca35dc7",
   "notice": {
     "title": "사랑해줘 논브레스 오버라이드",
     "body": "3곡 추가"
